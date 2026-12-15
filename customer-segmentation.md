@@ -21,13 +21,16 @@ to tailor its campaigns?
 2. **Reduced the number of inputs.** I ran principal component analysis
    (PCA) in R on Posit Cloud. I retained the first nine components,
    which together explained approximately 97% of the variance.
-3. **Chose the number of clusters.** My elbow plot showed bends at five
-   and seven clusters. I chose seven to give the marketing team more
-   specific customer profiles, then fitted a K-means model.
+3. **Chose the number of clusters.** I compared average silhouette widths
+   across candidate cluster counts. Ten clusters scored highest among the
+   options tested. I chose seven over five to give the marketing team
+   more specific customer profiles, then fitted a K-means model.
 4. **Profiled the segments.** I joined the cluster assignments back to the
    original customer records. I used charts to identify prominent
    demographic traits and box plots to compare median age and income.
+![PCA variance explained by component](./segmentation-pca-variance.png)
 
+![Average silhouette width by number of clusters](./segmentation-silhouette.png)
 ## What the data showed
 
 | Segment | Defining traits | Median age | Median annual income |
@@ -39,7 +42,7 @@ to tailor its campaigns?
 | 5 | Young single men in skilled jobs in mid-sized cities | 27 | 128,639 |
 | 6 | Unemployed women in small cities with the lowest median income | 33 | 85,690 |
 | 7 | Young single men in small cities | 27 | 105,012 |
-
+![Median age and income across the seven customer segments](./segmentation-median-profiles.png)
 Two segments had the same median age of 27 and were both predominantly
 single men. They differed in city size and median annual income.
 Segment 5 was based in mid-sized cities and had a median income of
