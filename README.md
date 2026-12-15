@@ -1,14 +1,22 @@
-# Jayden Le
-<img src="./jayden-le.webp" alt="Jayden Le" width="144" height="144"
-     style="object-fit: cover; object-position: center 32%; border-radius: 12px;">
-     
-**Business Analytics Project Portfolio**
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; padding: 24px 28px; margin: 20px 0 32px; background: #f3f7fc; border: 1px solid #dce5f0; border-radius: 16px;">
 
-I'm a junior at Saint Louis University studying Business Technology
-Management and Marketing. I use data to understand customer behavior,
-evaluate marketing decisions, and improve business processes.
+  <div style="flex: 1 1 320px; min-width: 0;">
+    <h1 style="margin: 0 0 6px; padding: 0; border: 0; color: #172d48;">Jayden Le</h1>
+    <p style="margin: 0 0 14px; color: #325f9a; font-weight: 600;">Business Analytics Portfolio</p>
+    <p style="margin: 0 0 18px; max-width: 54ch;">
+      I’m a junior at Saint Louis University studying Business Technology Management and Marketing. I use data to understand customer behavior, evaluate marketing decisions, and improve business processes.
+    </p>
+    <p style="margin: 0;">
+      <a href="/jayden-le-resume.pdf">View my résumé</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.linkedin.com/in/jaydentle/">Connect on LinkedIn</a>
+    </p>
+  </div>
 
-**[View my résumé](/jayden-le-resume.pdf) · [Connect on LinkedIn](https://www.linkedin.com/in/jaydentle/)**
+  <img src="./jayden-le.webp" alt="Jayden Le" width="160" height="200"
+       style="display: block; flex: 0 0 auto; width: 160px; height: 200px; object-fit: cover; object-position: center 32%; border-radius: 12px;">
+
+</div>
 ## Featured Projects
 
 ### [Sports Sponsorship Analysis](https://jaydentle.github.io/sponsorship-analysis.html)
