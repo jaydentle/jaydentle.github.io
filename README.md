@@ -14,9 +14,10 @@ Analyzed survey responses from 1,000 adult car owners and helped recommend shift
 Used PCA and K-means in R to identify seven customer segments and
 translate their differences into targeted marketing recommendations.
 
-### Disney & Netflix Tableau Dashboard
-Built an interactive Tableau dashboard to explore and compare
-Disney and Netflix data.
+### [Nailed It! Home Remodeling Analysis](https://jaydentle.github.io/home-remodeling-analysis.html)
+Used Tableau to compare county properties by remodeling status and
+designed a Canva infographic that translated the findings into
+homeowner-facing marketing recommendations.
 
 ## Skills
 Excel · Tableau · SQL · RStudio · Power BI · SAP S/4HANA
