@@ -1,5 +1,7 @@
 # Jayden Le
-**Business Analytics Portfolio**
+<img src="./jayden-le.webp" alt="Jayden Le" width="144" height="144"
+     style="object-fit: cover; object-position: center 32%; border-radius: 12px;">
+**Business Analytics Project Portfolio**
 
 I'm a junior at Saint Louis University studying Business Technology
 Management and Marketing. I use data to understand customer behavior,
