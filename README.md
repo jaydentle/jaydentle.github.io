@@ -8,8 +8,7 @@ evaluate marketing decisions, and improve business processes.
 ## Featured Projects
 
 ### [Sports Sponsorship Analysis](https://jaydentle.github.io/sponsorship-analysis.html)
-Analyzed survey responses from about 1,000 people and recommended
-dropping one sponsorship based on its low DIY score.
+Analyzed survey responses from 1,000 adult car owners and helped recommend shifting PBR’s sponsorship budget toward NASCAR and NHRA after PBR ranked lowest in awareness among avid fans and avid DIYers.
 
 ### Customer Segmentation
 Used PCA and K-means clustering to identify seven customer segments
