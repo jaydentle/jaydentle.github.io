@@ -8,7 +8,7 @@ evaluate marketing decisions, and improve business processes.
 
 ## Featured Projects
 
-### Sports Sponsorship Analysis
+### [Sports Sponsorship Analysis](https://jaydentle.github.io/sponsorship-analysis.html)
 Analyzed survey responses from about 1,000 people and recommended
 dropping one sponsorship based on its low DIY score.
 
