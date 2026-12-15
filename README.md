@@ -4,7 +4,7 @@
 I'm a junior at Saint Louis University studying Business Technology
 Management and Marketing. I use data to understand customer behavior,
 evaluate marketing decisions, and improve business processes.
-
+[View my résumé](/jayden-le-resume.pdf) · [Connect on LinkedIn](https://www.linkedin.com/in/jaydentle/)
 ## Featured Projects
 
 ### [Sports Sponsorship Analysis](https://jaydentle.github.io/sponsorship-analysis.html)
