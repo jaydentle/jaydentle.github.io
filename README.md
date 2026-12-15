@@ -1,4 +1,3 @@
-# jaydentle.github.io
 # Jayden Le
 **Business Analytics Portfolio**
 
