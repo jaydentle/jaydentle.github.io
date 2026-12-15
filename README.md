@@ -10,9 +10,9 @@ evaluate marketing decisions, and improve business processes.
 ### [Sports Sponsorship Analysis](https://jaydentle.github.io/sponsorship-analysis.html)
 Analyzed survey responses from 1,000 adult car owners and helped recommend shifting PBR’s sponsorship budget toward NASCAR and NHRA after PBR ranked lowest in awareness among avid fans and avid DIYers.
 
-### Customer Segmentation
-Used PCA and K-means clustering to identify seven customer segments
-and explore how a marketing team could approach them.
+### [Customer Segmentation Analysis](https://jaydentle.github.io/customer-segmentation.html)
+Used PCA and K-means in R to identify seven customer segments and
+translate their differences into targeted marketing recommendations.
 
 ### Disney & Netflix Tableau Dashboard
 Built an interactive Tableau dashboard to explore and compare
