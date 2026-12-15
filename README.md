@@ -32,4 +32,9 @@ designed a Canva infographic that translated the findings into
 homeowner-facing marketing recommendations.
 
 ## Skills
-Excel · Tableau · SQL · RStudio · Power BI · SAP S/4HANA
+
+**Analytics methods** · Survey analysis, ANOVA, chi-square tests, PCA, K-means clustering
+
+**Data and visualization tools** · Excel, SQL, R (RStudio), Tableau, Power BI
+
+**Business systems and processes** · SAP S/4HANA, BPMN process mapping
