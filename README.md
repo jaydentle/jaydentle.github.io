@@ -7,7 +7,7 @@
       I’m a junior at Saint Louis University double majoring in Business Technology Management and Marketing. I enjoy using data to understand what drives customer behavior and where a business should focus its efforts. In my projects, I’ve analyzed survey responses to compare sports sponsorships and used clustering to identify groups of customers with different needs. My favorite part is turning those findings into a clear recommendation.
     </p>
     <p style="margin: 0;">
-      <a href="/jayden-le-resume.pdf">View my résumé</a>
+      <a href="/jayden-le-resume.pdf">View my resume</a>
       &nbsp;·&nbsp;
       <a href="https://www.linkedin.com/in/jaydentle/">Connect on LinkedIn</a>
     </p>
