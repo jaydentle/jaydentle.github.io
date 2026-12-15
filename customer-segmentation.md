@@ -33,15 +33,21 @@ to tailor its campaigns?
 ![Average silhouette width by number of clusters](./segmentation-silhouette.png)
 ## What the data showed
 
-| Segment | Defining traits | Median age | Median annual income |
-| --- | --- | ---: | ---: |
-| 1 | Skilled employees in mid-sized cities | 34 | 122,870 |
-| 2 | Married university graduates with the highest median income | 54 | 135,705 |
-| 3 | Men in skilled jobs in big cities | 35 | 131,095 |
-| 4 | Married women in skilled jobs in small cities | 30 | 114,430 |
-| 5 | Young single men in skilled jobs in mid-sized cities | 27 | 128,639 |
-| 6 | Unemployed women in small cities with the lowest median income | 33 | 85,690 |
-| 7 | Young single men in small cities | 27 | 105,012 |
+<table>
+  <thead>
+    <tr><th>Segment</th><th>Defining traits</th><th>Median age</th><th>Median annual income</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>1</td><td>Skilled employees in mid-sized cities</td><td>34</td><td>122,870</td></tr>
+    <tr><td>2</td><td>Married university graduates with the highest median income</td><td>54</td><td>135,705</td></tr>
+    <tr><td>3</td><td>Men in skilled jobs in big cities</td><td>35</td><td>131,095</td></tr>
+    <tr><td>4</td><td>Married women in skilled jobs in small cities</td><td>30</td><td>114,430</td></tr>
+    <tr><td>5</td><td>Young single men in skilled jobs in mid-sized cities</td><td>27</td><td>128,639</td></tr>
+    <tr><td>6</td><td>Unemployed women in small cities with the lowest median income</td><td>33</td><td>85,690</td></tr>
+    <tr><td>7</td><td>Young single men in small cities</td><td>27</td><td>105,012</td></tr>
+  </tbody>
+</table>
+
 ![Median age and income across the seven customer segments](./segmentation-median-profiles.png)
 Two segments had the same median age of 27 and were both predominantly
 single men. They differed in city size and median annual income.
