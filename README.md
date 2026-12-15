@@ -1,12 +1,14 @@
 # Jayden Le
 <img src="./jayden-le.webp" alt="Jayden Le" width="144" height="144"
      style="object-fit: cover; object-position: center 32%; border-radius: 12px;">
+     
 **Business Analytics Project Portfolio**
 
 I'm a junior at Saint Louis University studying Business Technology
 Management and Marketing. I use data to understand customer behavior,
 evaluate marketing decisions, and improve business processes.
-[View my résumé](/jayden-le-resume.pdf) · [Connect on LinkedIn](https://www.linkedin.com/in/jaydentle/)
+
+**[View my résumé](/jayden-le-resume.pdf) · [Connect on LinkedIn](https://www.linkedin.com/in/jaydentle/)**
 ## Featured Projects
 
 ### [Sports Sponsorship Analysis](https://jaydentle.github.io/sponsorship-analysis.html)
